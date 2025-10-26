@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/11/11 23:01:35.000.442,=C:\Users\fusco\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2024/11/11 23:03:27.000.235,C:\Users\fusco\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Altro Desktop\Prog\Delphi\Quindici\Quindici.dfm</Transaction>
+    <Transaction>2024/11/11 23:03:27.000.235,C:\Users\fusco\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Altro Desktop\Prog\Delphi\Quindici\Quindici.pas</Transaction>
+    <Transaction>2024/11/11 23:05:09.000.481,C:\Altro Desktop\Prog\Delphi\Quindici\Quindici.pas=C:\Altro Desktop\Prog\Delphi\Quindici\Main.pas</Transaction>
+    <Transaction>2024/11/11 23:05:09.000.482,C:\Altro Desktop\Prog\Delphi\Quindici\Quindici.dfm=C:\Altro Desktop\Prog\Delphi\Quindici\Main.dfm</Transaction>
+    <Transaction>2024/11/11 23:05:19.000.340,C:\Users\fusco\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\fusco\Documents\Embarcadero\Studio\Projects\Quindici.dproj</Transaction>
+    <Transaction>2024/11/11 23:05:27.000.781,C:\Users\fusco\Documents\Embarcadero\Studio\Projects\Quindici.dproj=C:\Altro Desktop\Prog\Delphi\Quindici\Quindici.dproj</Transaction>
+    <Transaction>2024/11/15 15:40:26.000.526,C:\Altro Desktop\Prog\Delphi\Quindici\Main.pas=</Transaction>
+    <Transaction>2024/11/15 15:42:36.000.441,=C:\Altro Desktop\Prog\Delphi\Quindici\Main.pas</Transaction>
+  </Transactions>
+</BorlandProject>
